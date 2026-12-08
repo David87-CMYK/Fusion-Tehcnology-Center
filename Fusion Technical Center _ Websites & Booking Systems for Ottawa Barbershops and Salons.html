@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fusion Technical Center | Websites &amp; Booking Systems for Ottawa Barbershops and Salons</title>
+<meta name="claude:search" content="Marketing website for Fusion Technical Center (FTC), an Ottawa digital growth studio for barbershops and salons. Five pages: home, services, pricing, about and contact. Covers websites, online booking, automation, digital marketing and analytics. Looks like a clean, modern agency site.">
+<meta name="description" content="Fusion Technical Center builds websites, online booking, automation and local marketing for Ottawa barbershops and salons. Fill more chairs, cut no-shows, and see what grows your business.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#101820;--bg:#f6f7f9;--surface:#fff;--line:#dde1e7;--muted:#566272;--red:#d92f38;--blue:#1d5bbf;--on-ink:#f6f7f9;--ink-bg:#101820;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#eef1f5;--bg:#0c1219;--surface:#141d27;--line:#26323f;--muted:#9aa7b6;--red:#ff5a62;--blue:#6ea2ff;--on-ink:#101820;--ink-bg:#eef1f5}}
+:root[data-theme="dark"]{--ink:#eef1f5;--bg:#0c1219;--surface:#141d27;--line:#26323f;--muted:#9aa7b6;--red:#ff5a62;--blue:#6ea2ff;--on-ink:#101820;--ink-bg:#eef1f5}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Instrument Sans",system-ui,sans-serif;line-height:1.05;margin:0 0 .5em;letter-spacing:-.02em}
+h1{font-size:clamp(2.4rem,6.5vw,4.6rem);font-weight:800}
+h2{font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:700}
+h3{font-size:1.25rem;font-weight:700;line-height:1.2}
+p{margin:0 0 1em;max-width:62ch}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;flex-wrap:wrap}
+.logo{font:800 1.3rem "Bricolage Grotesque",sans-serif;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:.6rem}
+nav{display:flex;gap:.25rem;flex-wrap:wrap}
+nav a{padding:.45rem .8rem;border-radius:999px;text-decoration:none;color:var(--ink);font-weight:500}
+nav a[aria-current="page"]{background:var(--ink-bg);color:var(--on-ink)}
+.btn{display:inline-block;padding:.85rem 1.4rem;border-radius:10px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn:hover{filter:brightness(1.08)}
+section[data-page]{display:none}
+section[data-page].on{display:block}
+.hero{padding:clamp(3rem,9vw,6.5rem) 0 clamp(2.5rem,6vw,4rem)}
+.hero p.lead{font-size:1.25rem;color:var(--muted);max-width:56ch}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem}
+.block{padding:clamp(2.5rem,6vw,4.5rem) 0;border-top:1px solid var(--line)}
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:1.8rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.5rem}
+.card p{color:var(--muted);margin:0}
+.proof{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;margin-top:1.5rem}
+.proof strong{display:block;font:800 2.2rem "Bricolage Grotesque",sans-serif;color:var(--red)}
+.dark{background:var(--ink-bg);color:var(--on-ink);border-top:0}
+.dark p,.dark .card p{color:inherit;opacity:.85}
+.dark .card{background:transparent;border-color:rgba(128,140,155,.4)}
+.price{display:flex;flex-direction:column}
+.price .amt{font:800 2.4rem "Bricolage Grotesque",sans-serif;margin:.3rem 0}
+.price .amt small{font:500 1rem "Instrument Sans",sans-serif;color:var(--muted)}
+.price ul{padding-left:1.1rem;margin:1rem 0 1.5rem;color:var(--muted)}
+.price .btn{margin-top:auto;text-align:center}
+.price.feat{border:2px solid var(--red)}
+.tag{align-self:flex-start;background:var(--red);color:#fff;font-size:.8rem;font-weight:600;padding:.15rem .6rem;border-radius:999px;margin-bottom:.6rem}
+details{border-bottom:1px solid var(--line);padding:1rem 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:.6rem 0 0;color:var(--muted)}
+.split{display:grid;gap:2.5rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+form{display:grid;gap:1rem}
+label{font-weight:600;display:grid;gap:.35rem}
+input,select,textarea{font:inherit;padding:.75rem .9rem;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);width:100%}
+.note{font-size:.95rem;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--muted);font-size:.95rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap bar">
+<a class="logo" href="#home" aria-label="Fusion Technical Center home">Fusion Technical Center</a>
+<nav aria-label="Main">
+<a href="#home">Home</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<main>
+<!-- HOME -->
+<section data-page="home" data-title="Fusion Technical Center | Websites &amp; Booking for Ottawa Barbershops and Salons" data-desc="Ottawa’s digital growth partner for barbershops and salons. Websites, online booking, automation, marketing and analytics that fill your chairs.">
+<div class="wrap hero">
+<h1>Fill every chair. Keep every client.</h1>
+<p class="lead">Fusion Technical Center (FTC) helps Ottawa barbershops and salons grow with fast websites, online booking, automated reminders, local marketing and clear analytics, all built by one team.</p>
+<div class="cta"><a class="btn" href="#contact">Book a free growth audit</a><a class="btn alt" href="#services">See what we build</a></div>
+</div>
+<div class="wrap block">
+<h2>Great cuts deserve a great online presence</h2>
+<p>Most Ottawa clients pick a shop from a phone search, then book in under two minutes, or move on. If your site is slow, your booking link is buried, or your Google listing is thin, they choose the shop down the street. FTC fixes that.</p>
+<div class="grid">
+<div class="card"><h3>A website that books</h3><p>Mobile-first sites for barbershops and salons, tuned for “barber near me” and “hair salon Ottawa” searches.</p></div>
+<div class="card"><h3>Fewer no-shows</h3><p>Automatic text and email reminders, deposits and waitlists that refill cancelled slots.</p></div>
+<div class="card"><h3>More new clients</h3><p>Local SEO, Google Business Profile management and paid campaigns aimed at your neighbourhood.</p></div>
+<div class="card"><h3>Numbers you can use</h3><p>A simple dashboard showing bookings, repeat visits, top services and where clients came from.</p></div>
+</div>
+</div>
+<div class="wrap block">
+<h2>Built for the way Ottawa shops actually work</h2>
+<p>From ByWard Market and Centretown to Westboro, the Glebe, Kanata, Barrhaven and Orléans, local service businesses win on reputation and convenience. We set up the systems that turn both into steady bookings.</p>
+<div class="proof">
+<div><strong>1 team</strong>Website, booking, marketing and analytics under one roof</div>
+<div><strong>14 days</strong>Typical time to launch a new site and booking system</div>
+<div><strong>0 jargon</strong>Plain-language reports, monthly, with next steps</div>
+</div>
+</div>
+<div class="block dark"><div class="wrap">
+<h2>Ready to see where your shop is leaking bookings?</h2>
+<p>Get a free growth audit: we review your website, Google listing, booking flow and local rankings, then send you a prioritized plan. No contract, no pressure.</p>
+<div class="cta"><a class="btn" href="#contact">Request my audit</a></div>
+</div></div>
+</section>
+
+<!-- SERVICES -->
+<section data-page="services" data-title="Barbershop &amp; Salon Digital Services in Ottawa | Fusion Technical Center" data-desc="Web design, online booking systems, automation, local SEO, digital marketing and analytics for Ottawa barbershops and salons.">
+<div class="wrap hero">
+<h1>Everything your shop needs to grow online</h1>
+<p class="lead">Five connected services, one clear goal: more booked chairs and more clients who come back.</p>
+</div>
+<div class="wrap block">
+<h2>Website design and development</h2>
+<p>Fast, mobile-first websites that show your work, your team, your prices and one obvious button: Book now. Every site includes local SEO basics, Google Maps integration, service pages for each cut, colour or treatment you offer, and a photo gallery that loads quickly on any phone.</p>
+<h2>Online booking systems</h2>
+<p>Clients book 24/7 by stylist, service and time, and sync to your calendar. We set up deposits, cancellation policies, buffer times, walk-in rules and a waitlist. Whether you use Square, Fresha, Acuity or a custom flow, we connect it to your site and your reminders.</p>
+<h2>Automation</h2>
+<p>Stop doing admin by hand. We automate appointment reminders, “time for your next cut” rebooking nudges, review requests after a visit, birthday offers and win-back messages for clients who haven’t returned in 8 weeks.</p>
+<h2>Digital marketing and local SEO</h2>
+<p>We optimize your Google Business Profile, build local landing pages for Ottawa neighbourhoods, manage Instagram and Google Ads, and turn happy clients into five-star reviews. Your shop shows up where people in Ottawa are already searching.</p>
+<h2>Analytics and reporting</h2>
+<p>A clean monthly dashboard shows bookings, no-show rate, rebooking rate, revenue per service and your best lead sources. You’ll know which campaigns pay off and which ones to stop.</p>
+<div class="cta"><a class="btn" href="#pricing">View pricing</a><a class="btn alt" href="#contact">Talk to our team</a></div>
+</div>
+</section>
+
+<!-- PRICING -->
+<section data-page="pricing" data-title="Pricing | Websites &amp; Marketing for Ottawa Barbershops and Salons | FTC" data-desc="Simple, transparent pricing in CAD for Ottawa barbershops and salons. Website and booking launch packages with optional monthly growth plans.">
+<div class="wrap hero">
+<h1>Simple pricing. No surprise invoices.</h1>
+<p class="lead">Three packages in Canadian dollars. Start with a launch, then add monthly growth support when you’re ready.</p>
+</div>
+<div class="wrap block">
+<div class="grid">
+<div class="card price"><h3>Launch</h3><p>For single-chair shops getting online properly.</p><div class="amt">$1,490 <small>one-time</small></div>
+<ul><li>5-page mobile-first website</li><li>Online booking setup</li><li>Google Business Profile tune-up</li><li>Local SEO basics</li></ul><a class="btn" href="#contact">Choose Launch</a></div>
+<div class="card price feat"><span class="tag">Most popular</span><h3>Grow</h3><p>For busy shops that want more bookings.</p><div class="amt">$899 <small>/ month</small></div>
+<ul><li>Everything in Launch</li><li>Automated reminders and rebooking</li><li>Local SEO and review generation</li><li>Monthly analytics report</li></ul><a class="btn" href="#contact">Choose Grow</a></div>
+<div class="card price"><h3>Scale</h3><p>For multi-location salons and growing brands.</p><div class="amt">$1,990 <small>/ month</small></div>
+<ul><li>Everything in Grow</li><li>Google and Instagram ad management</li><li>Multi-location pages and booking</li><li>Quarterly strategy session</li></ul><a class="btn" href="#contact">Choose Scale</a></div>
+</div>
+<p class="note" style="margin-top:1.5rem">Prices exclude HST. Ad spend is paid separately. We’ll confirm your exact quote after a free audit.</p>
+</div>
+<div class="wrap block">
+<h2>Pricing questions</h2>
+<details><summary>Is there a long-term contract?</summary><p>No. Launch is a one-time project, and monthly plans run month to month with 30 days’ notice.</p></details>
+<details><summary>Can I keep my current booking software?</summary><p>Yes. We connect your site, reminders and analytics to the booking tool you already use, or recommend a better fit if yours is holding you back.</p></details>
+<details><summary>How fast can my shop go live?</summary><p>Most Ottawa barbershops and salons launch in about 14 days once we have your photos, services and prices.</p></details>
+<details><summary>Do you work with chair-rental and multi-location salons?</summary><p>Yes. Our Scale plan covers multiple locations, stylist profiles and separate booking pages.</p></details>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section data-page="about" data-title="About Fusion Technical Center | Ottawa Digital Growth Partner for Salons" data-desc="Fusion Technical Center is an Ottawa startup helping barbershops and salons grow with technology, marketing and data.">
+<div class="wrap hero">
+<h1>We help the people who help Ottawa look good</h1>
+<p class="lead">FTC is a digital growth startup based in Ottawa. We exist because skilled barbers and stylists shouldn’t lose clients to a clunky website or a missed text.</p>
+</div>
+<div class="wrap block split">
+<div>
+<h2>Our story</h2>
+<p>Barbershops and salons run on craft and relationships, yet most of the tools built for them are either too basic or too complicated. We started Fusion Technical Center to bridge that gap, bringing the tech, marketing and analytics that big brands use to independent shops, at a scale and price that makes sense.</p>
+<p>Being a startup means we’re hands-on and fast. You’ll talk to the people building your site, not a ticket queue.</p>
+</div>
+<div>
+<h2>What we believe</h2>
+<div class="card" style="margin-bottom:1rem"><h3>Bookings over vanity metrics</h3><p>We measure success in filled chairs and repeat visits.</p></div>
+<div class="card" style="margin-bottom:1rem"><h3>Local first</h3><p>We know Ottawa’s neighbourhoods, seasons and search habits.</p></div>
+<div class="card"><h3>Plain talk</h3><p>No jargon, no lock-in, and clear reporting every month.</p></div>
+</div>
+</div>
+<div class="block dark"><div class="wrap">
+<h2>Let’s grow your shop together</h2>
+<p>Tell us about your business and we’ll show you the quickest wins.</p>
+<div class="cta"><a class="btn" href="#contact">Contact FTC</a></div>
+</div></div>
+</section>
+
+<!-- CONTACT -->
+<section data-page="contact" data-title="Contact Fusion Technical Center | Free Growth Audit for Ottawa Shops" data-desc="Request a free growth audit for your Ottawa barbershop or salon. Tell Fusion Technical Center about your business and we’ll reply within one business day.">
+<div class="wrap hero">
+<h1>Get your free growth audit</h1>
+<p class="lead">Tell us about your shop. We’ll review your website, bookings and local search presence, and reply within one business day.</p>
+</div>
+<div class="wrap block split">
+<form id="cf" novalidate>
+<label>Your name<input name="name" required autocomplete="name"></label>
+<label>Email<input name="email" type="email" required autocomplete="email"></label>
+<label>Shop name and neighbourhood<input name="shop" placeholder="e.g. Fade Lab, Westboro"></label>
+<label>What do you need most?<select name="need"><option>A new website</option><option>Online booking</option><option>Fewer no-shows</option><option>More local clients</option><option>Not sure yet</option></select></label>
+<label>Message<textarea name="msg" rows="4"></textarea></label>
+<button class="btn" type="submit">Request my audit</button>
+<p class="note" id="status" role="status"></p>
+</form>
+<div>
+<h2>Prefer to reach out directly?</h2>
+<p>Email <a href="mailto:hello@fusiontechnicalcenter.ca">hello@fusiontechnicalcenter.ca</a></p>
+<p>Serving barbershops and salons across Ottawa, including Kanata, Barrhaven, Orléans, Nepean and the downtown core.</p>
+<p>Hours: Monday to Friday, 9 a.m. to 5 p.m. ET</p>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Fusion Technical Center. Ottawa, Ontario.</span><span>Websites, booking and growth for barbershops and salons.</span></div></footer>
+
+<script>
+(function(){
+var pages=[].slice.call(document.querySelectorAll("section[data-page]"));
+var links=[].slice.call(document.querySelectorAll("nav a"));
+var metaDesc=document.querySelector('meta[name="description"]');
+function route(){
+  var h=(location.hash||"#home").slice(1);
+  var cur=pages.filter(function(p){return p.dataset.page===h})[0]||pages[0];
+  pages.forEach(function(p){p.classList.toggle("on",p===cur)});
+  links.forEach(function(a){if(a.getAttribute("href")==="#"+cur.dataset.page){a.setAttribute("aria-current","page")}else{a.removeAttribute("aria-current")}});
+  var t=document.createElement("textarea");t.innerHTML=cur.dataset.title;document.title=t.value;
+  metaDesc.setAttribute("content",cur.dataset.desc);
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",route);route();
+document.getElementById("cf").addEventListener("submit",function(e){
+  e.preventDefault();
+  var f=e.target,s=document.getElementById("status");
+  if(!f.name.value.trim()||!/\S+@\S+\.\S+/.test(f.email.value)){s.textContent="Add your name and a valid email so we can reply.";return}
+  var body="Name: "+f.name.value+"\nEmail: "+f.email.value+"\nShop: "+f.shop.value+"\nNeed: "+f.need.value+"\n\n"+f.msg.value;
+  location.href="mailto:hello@fusiontechnicalcenter.ca?subject="+encodeURIComponent("Free growth audit request")+"&body="+encodeURIComponent(body);
+  s.textContent="Your email app should open with your request ready to send.";
+});
+})();
+</script>
+</body>
+</html>
